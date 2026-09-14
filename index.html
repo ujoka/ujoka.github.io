@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Andres Martinez — Mechatronics & Robotics Engineer</title>
+<meta name="description" content="Portfolio of Andres Martinez, Mechatronics & Robotics Engineer at Texas A&M University.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grid-backdrop" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="topbar">
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <span class="topbar-id">AM / mechatronics</span>
+</header>
+
+<nav class="sidebar" id="sidebar">
+  <div class="sidebar-head">
+    <span class="mono id-tag">unit-2027</span>
+    <h1 class="sidebar-name">Andres<br>Martinez</h1>
+    <p class="sidebar-role">Mechatronics &amp; Robotics Engineer</p>
+  </div>
+  <ul class="sidebar-nav">
+    <li><a href="#overview" class="nav-link active" data-section="overview">Overview</a></li>
+    <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+    <li><a href="#projects" class="nav-link" data-section="projects">Extracurricular Work</a></li>
+    <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+    <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+    <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+  </ul>
+  <div class="sidebar-foot mono">
+    <a href="https://www.linkedin.com/in/andressmartinez" target="_blank" rel="noopener">linkedin →</a>
+    <a href="mailto:andresmartinez@tamu.com">email →</a>
+  </div>
+</nav>
+
+<main class="content">
+
+  <!-- ============ OVERVIEW / HERO ============ -->
+  <section id="overview" class="section hero">
+    <div class="hero-schematic" aria-hidden="true">
+      <svg viewBox="0 0 400 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="180" r="6" class="joint"/>
+        <line x1="40" y1="180" x2="120" y2="130" class="link"/>
+        <circle cx="120" cy="130" r="6" class="joint"/>
+        <line x1="120" y1="130" x2="180" y2="60" class="link"/>
+        <circle cx="180" cy="60" r="6" class="joint"/>
+        <line x1="180" y1="60" x2="270" y2="45" class="link"/>
+        <circle cx="270" cy="45" r="6" class="joint"/>
+        <line x1="270" y1="45" x2="340" y2="90" class="link"/>
+        <circle cx="340" cy="90" r="9" class="joint end"/>
+        <circle cx="40" cy="180" r="14" class="joint-ring"/>
+      </svg>
+    </div>
+
+    <p class="mono eyebrow">Portfolio — rev. 2026</p>
+    <h2 class="hero-title">Robots that move through hard terrain and tight constraints.</h2>
+    <p class="hero-bio">
+      I design, model, and control robotic systems end to end — from kinematics and mechanical
+      structure to the control loops that make them move. My recent work spans hyper-redundant
+      snake robots, planetary rover mobility, and collaborative welding platforms, built at the
+      Biorobotics Lab, RAD Laboratory, and Rainier Labs.
+    </p>
+
+    <div class="spec-table">
+      <div class="spec-row">
+        <span class="spec-key mono">Location</span>
+        <span class="spec-val">College Station, Texas</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key mono">Program</span>
+        <span class="spec-val">B.S. Mechatronics Engineering, Texas A&amp;M University — minor in Mathematics</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key mono">GPA</span>
+        <span class="spec-val">3.82 / 4.00</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key mono">Focus</span>
+        <span class="spec-val">Locomotion &amp; kinematics, motion control, mechanical design</span>
+      </div>
+      <div class="spec-row">
+        <span class="spec-key mono">Languages</span>
+        <span class="spec-val">English, Spanish</span>
+      </div>
+    </div>
+
+    <div class="metric-strip">
+      <div class="metric">
+        <span class="metric-value mono">1.22×10⁻⁵</span>
+        <span class="metric-label">mean trajectory error (BL²), snake-robot gait reconstruction</span>
+      </div>
+      <div class="metric">
+        <span class="metric-value mono">&lt;0.084 s</span>
+        <span class="metric-label">max reconstruction time, deployed ROS2 package</span>
+      </div>
+      <div class="metric">
+        <span class="metric-value mono">4,000 lbs</span>
+        <span class="metric-label">multimodal lift capacity, rover assembly cradle</span>
+      </div>
+      <div class="metric">
+        <span class="metric-value mono">360°</span>
+        <span class="metric-label">steering range, holonomic drive-steer system</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience" class="section">
+    <h2 class="section-title">Experience</h2>
+    <p class="section-lede">Three research and industry roles, each centered on a different part of a robot's motion — algorithmic, mechanical, and electrical.</p>
+
+    <ol class="timeline">
+      <li class="timeline-item">
+        <div class="timeline-marker mono">01</div>
+        <div class="timeline-body">
+          <div class="timeline-head">
+            <h3>Robotics Engineering Intern</h3>
+            <span class="mono timeline-date">May 2026 – Aug 2026</span>
+          </div>
+          <p class="timeline-org">Biorobotics Lab, Carnegie Mellon University Robotics Institute — under Dr. Howie Choset</p>
+          <ul class="timeline-points">
+            <li>Developed a chain-fitting kinematics control algorithm for hyper-redundant snake robots, supporting non-homogeneous module configurations to match an objective gait backbone and achieve optimal robot-environment contact for locomotion.</li>
+            <li>Reached a mean-squared trajectory-reconstruction error of ≈1.2192×10⁻⁵ ± 1.1640×10⁻⁴ BL² across most implemented gaits, surpassing prior state-of-the-art methods.</li>
+            <li>Extended the lab's ROS2 control framework and shipped the chain-fitting algorithm as a deployable package with a maximum trajectory-reconstruction time under 0.0837 seconds.</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">ROS2</span><span class="tag">Kinematics</span><span class="tag">Python</span><span class="tag">Snake robots</span>
+          </div>
+        </div>
+      </li>
+
+      <li class="timeline-item">
+        <div class="timeline-marker mono">02</div>
+        <div class="timeline-body">
+          <div class="timeline-head">
+            <h3>Research Engineer</h3>
+            <span class="mono timeline-date">Sep 2025 – Mar 2026</span>
+          </div>
+          <p class="timeline-org">Rainier Labs — under Punarjay Chakravarty</p>
+          <ul class="timeline-points">
+            <li>Led mechanical development of a mobile robotic welding platform built around a teach-and-repeat, automated 6DOF robot arm.</li>
+            <li>Designed the complete platform CAD, using mathematical optimization and parametrization through static and dynamic analysis to integrate the collaborative arm with balanced load distribution.</li>
+            <li>Simulated the platform in MATLAB Simulink to automate PID tuning and predict dynamic response to structural changes.</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">CAD</span><span class="tag">Simulink</span><span class="tag">PID tuning</span><span class="tag">6DOF arm</span>
+          </div>
+        </div>
+      </li>
+
+      <li class="timeline-item">
+        <div class="timeline-marker mono">03</div>
+        <div class="timeline-body">
+          <div class="timeline-head">
+            <h3>Robotics Engineering Intern</h3>
+            <span class="mono timeline-date">May 2025 – Aug 2025</span>
+          </div>
+          <p class="timeline-org">Robotics and Automation Design (RAD) Laboratory — under Dr. Robert Ambrose</p>
+          <ul class="timeline-points">
+            <li>Designed a parametrized spoked wheel with modular grouser configurations, optimizing traction and impact strength while minimizing lateral stress to prevent buckling.</li>
+            <li>Developed an assembly cradle for an exploration rover with roughly 4,000 lbs. of multimodal lifting capacity, including a custom circuit for simultaneous control of multiple base lifts.</li>
+            <li>Programmed and operated ODrive motor controllers over CAN with encoder feedback, tuning PID response for accuracy under load.</li>
+            <li>Chaired technical reviews evaluating mechanical components for future integration into the rover's systems.</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">CAN bus</span><span class="tag">ODrive</span><span class="tag">Wheel design</span><span class="tag">FEA</span>
+          </div>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ PROJECTS / EXTRACURRICULAR ============ -->
+  <section id="projects" class="section">
+    <h2 class="section-title">Extracurricular Work</h2>
+    <p class="section-lede">Leadership and technical roles outside of coursework and internships.</p>
+
+    <div class="project-grid">
+      <article class="project-card">
+        <div class="project-head">
+          <h3>SOMTECH — Society of Mechatronics Engineers</h3>
+          <span class="mono">Mar 2024 – Present</span>
+        </div>
+        <p class="project-role">Project Manager &amp; Mechanical Lead</p>
+        <ul class="timeline-points">
+          <li>Spearheaded a multidisciplinary team building fully functional rover prototypes for complex navigation and servicing tasks, representing Texas A&amp;M at the University Rover Competition.</li>
+          <li>Designed, simulated, and prototyped a 6DOF robotic arm and a sample extraction and analysis system for field deployment on the rover.</li>
+          <li>Built a complete drive-steer system with 360° steering control, optimizing traction, drawbar pull, and holonomic mobility.</li>
+          <li>Designed a modular test rig to evaluate wheel designs and collect terramechanical data validating the team's research.</li>
+          <li>Optimized mechanical designs for load distribution and weight reduction using FEA, stress/strain analysis, and topology optimization.</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Rover design</span><span class="tag">FEA</span><span class="tag">Drive-steer systems</span>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-head">
+          <h3>NASA Proposal Writing and Evaluation Experience Academy</h3>
+          <span class="mono">Sep 2024 – Dec 2024</span>
+        </div>
+        <p class="project-role">Principal Investigator &amp; Primary Reviewer</p>
+        <ul class="timeline-points">
+          <li>Co-authored a technical proposal in response to a request from NASA Marshall Space Flight Center, with support from subject matter experts.</li>
+          <li>Led a team of 10 to complete a proposal for a novel technology selected by NASA, built on Neural Radiance Fields (NeRF) and Gaussian Splatting.</li>
+          <li>Chaired the review panel for NASA solicitation responses, scoring proposals and identifying strengths and weaknesses to provide feedback.</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Technical writing</span><span class="tag">NeRF</span><span class="tag">Gaussian splatting</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section">
+    <h2 class="section-title">Skills</h2>
+    <p class="section-lede">Grounded in the mechanical, electrical, and software layers that a working robot actually needs.</p>
+
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3 class="skill-group-title mono">Mechanical</h3>
+        <ul class="skill-list">
+          <li>SolidWorks</li><li>NX Siemens</li><li>FEA</li><li>Parametrization</li>
+          <li>3D printing</li><li>Design for Manufacturing / Assembly</li><li>Rapid prototyping</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 class="skill-group-title mono">Software &amp; Controls</h3>
+        <ul class="skill-list">
+          <li>Python</li><li>C</li><li>C++</li><li>Assembly</li><li>CAN</li><li>I2C</li>
+          <li>Simulink</li><li>MATLAB</li><li>Linux</li><li>Git</li><li>ROS2 (intermediate)</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 class="skill-group-title mono">Electrical</h3>
+        <ul class="skill-list">
+          <li>Circuit design &amp; analysis</li><li>Multisim</li><li>Quartus</li>
+          <li>Raspberry Pi</li><li>Arduino IDE</li><li>Soldering &amp; wire prep</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 class="skill-group-title mono">Other</h3>
+        <ul class="skill-list">
+          <li>Bilingual — Spanish &amp; English</li>
+          <li>Technical proposal &amp; research writing</li>
+          <li>Novel technology development through research</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section id="education" class="section">
+    <h2 class="section-title">Education</h2>
+    <div class="edu-card">
+      <div class="edu-head">
+        <h3>Texas A&amp;M University</h3>
+        <span class="mono">Expected May 2027</span>
+      </div>
+      <p class="edu-degree">B.S. in Mechatronics Engineering — minor in Mathematics</p>
+      <p class="edu-detail">GPA: 3.82 / 4.00 · College Station, Texas</p>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section contact-section">
+    <h2 class="section-title">Contact</h2>
+    <p class="section-lede">Open to conversations about robotics, mechatronics, and research roles.</p>
+    <div class="contact-grid">
+      <a class="contact-item" href="mailto:andresmartinez@tamu.com">
+        <span class="mono contact-key">Email</span>
+        <span class="contact-val">andresmartinez@tamu.com</span>
+      </a>
+      <a class="contact-item" href="tel:+19159749353">
+        <span class="mono contact-key">Phone</span>
+        <span class="contact-val">+1 (915) 974-9353</span>
+      </a>
+      <a class="contact-item" href="https://www.linkedin.com/in/andressmartinez" target="_blank" rel="noopener">
+        <span class="mono contact-key">LinkedIn</span>
+        <span class="contact-val">linkedin.com/in/andressmartinez</span>
+      </a>
+      <div class="contact-item">
+        <span class="mono contact-key">Location</span>
+        <span class="contact-val">College Station, Texas</span>
+      </div>
+    </div>
+    <p class="footer-note mono">Built &amp; deployed with GitHub Pages.</p>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
