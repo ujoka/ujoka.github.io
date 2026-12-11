@@ -9,17 +9,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 </head>
 <body class="detail-page">
 
 <div class="grid-backdrop" aria-hidden="true"></div>
 
 <header class="detail-topbar">
-  <a href="../index.html#experience" class="back-link mono">← Back to portfolio</a>
+  <a href="../index.html#work_experience" class="back-link mono">← Back to portfolio</a>
 </header>
 
 <main class="detail-content">
-  <p class="mono eyebrow">Experience</p>
+  <p class="mono eyebrow">Work Experience</p>
   <h1 class="detail-title">Chain-fitting kinematics for hyper-redundant snake robots</h1>
   <p class="detail-org">Biorobotics Lab, Carnegie Mellon University Robotics Institute</p>
 
@@ -33,11 +34,11 @@
     <h2>Overview</h2>
     <p>
       Hyper-redundant snake robots move by fitting their many joints to a target gait
-      shape, but that gets harder when the robot's modules aren't identical — different
-      segments, sensors, or actuators along the chain. I built a chain-fitting kinematics
-      control algorithm that matches an objective gait backbone across non-homogeneous
-      module configurations, so the robot can still find optimal contact points with its
-      environment and keep moving efficiently.
+      shape, but that gets harder when the robot's modules aren't identical. Their mechanical 
+      configurations may have different segments, sensors, or actuators along the chain. 
+      I built a chain-fitting kinematics control algorithm that matches an objective gait 
+      backbone across non-homogeneous module configurations, so the robot can still find 
+      optimal contact points with its environment and keep moving efficiently.
     </p>
     <p>
       The algorithm needed to be both accurate and fast enough to run in a real control
@@ -50,31 +51,31 @@
   <section class="detail-block">
     <h2>Media</h2>
     <div class="media-grid">
-      <figure class="media-slot">
+      <figure class="media-slot" data-src="../assets/video/REU_conical_sidewinding_CF_RVIZ.mp4">
         <div class="media-placeholder">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10.5" r="1.5"/><path d="M21 15l-5-5-4 4-3-3-6 6"/></svg>
-          <span>Add image or video</span>
+          <span>Add image, video, or 3D model (set data-src on this figure)</span>
         </div>
         <figcaption>A demo clip of the snake robot executing a fitted gait</figcaption>
       </figure>
-      <figure class="media-slot">
+      <figure class="media-slot" data-src="../assets/video/TargetBackbone_AbstractReconstruction.gif">
         <div class="media-placeholder">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10.5" r="1.5"/><path d="M21 15l-5-5-4 4-3-3-6 6"/></svg>
-          <span>Add image or video</span>
+          <span>Add image, video, or 3D model (set data-src on this figure)</span>
         </div>
         <figcaption>A visualization of the gait backbone and reconstructed trajectory</figcaption>
       </figure>
-      <figure class="media-slot">
+      <figure class="media-slot" data-src="../assets/video/ReU-Snake_Teleoperation_GaitTests.mp4">
         <div class="media-placeholder">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10.5" r="1.5"/><path d="M21 15l-5-5-4 4-3-3-6 6"/></svg>
-          <span>Add image or video</span>
+          <span>Add image, video, or 3D model (set data-src on this figure)</span>
         </div>
         <figcaption>The physical robot and lab setup</figcaption>
       </figure>
       <figure class="media-slot">
         <div class="media-placeholder">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10.5" r="1.5"/><path d="M21 15l-5-5-4 4-3-3-6 6"/></svg>
-          <span>Add image or video</span>
+          <span>Add image, video, or 3D model (set data-src on this figure)</span>
         </div>
         <figcaption>A diagram of the ROS2 package architecture</figcaption>
       </figure>
@@ -94,5 +95,6 @@
     <span class="tag">ROS2</span><span class="tag">Kinematics</span><span class="tag">Python</span><span class="tag">Snake robots</span><span class="tag">Trajectory optimization</span>
   </div>
 </main>
+<script type="module">import {initMediaSlots} from "../viewer.js"; initMediaSlots();</script>
 </body>
 </html>
